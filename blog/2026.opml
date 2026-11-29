@@ -5,6 +5,9 @@
   </head>
   <body>
     <outline text="November 2026" type="calendarMonth" date="2026-11">
+      <outline text="29th November" type="calendarDay" date="2026-11-29">
+        <outline text="I'm really digging the new updates to [TheBrain](https://thebrain.com). I wish more people would give it a serious try. Especially now that all of the features can be used for free. It really has become my &quot;Hub of Everything™&quot;. For example, here's an alternative view of my thoughts linked to &quot;Cameras&quot;... ![20261129 cameras collection](/images/2026/11/20261129-cameras-collection-29105056.webp). How cool is that?" created="Sun, 29 Nov 2026 10:48:09 GMT"/>
+      </outline>
       <outline text="28th November" type="calendarDay" date="2026-11-28">
         <outline text="Oh dear, I have _waaay_ too many ways to do things." created="Sat, 28 Nov 2026 11:39:11 GMT"/>
       </outline>
