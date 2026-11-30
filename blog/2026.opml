@@ -7,7 +7,7 @@
     <outline text="November 2026" type="calendarMonth" date="2026-11">
       <outline text="30th November" type="calendarDay" date="2026-11-30">
         <outline text="Organum" created="Mon, 30 Nov 2026 10:47:11 GMT">
-          <outline text="Mike Hall has created a PWA Org mode editor called [Organum](https://organum.puddingtime.net/). It's a great idea. Where it might fit in my workflow remains to be seen" created="Mon, 30 Nov 2026 10:48:25 GMT"/>
+          <outline text="[Mike Hall](https://mike.puddingtime.org/) has created a PWA Org mode editor called [Organum](https://organum.puddingtime.net/). It's a great idea. Where it might fit in my workflow remains to be seen" created="Mon, 30 Nov 2026 10:48:25 GMT"/>
         </outline>
       </outline>
       <outline text="29th November" type="calendarDay" date="2026-11-29">
