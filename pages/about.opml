@@ -6,10 +6,10 @@
     <porridge:navOrder>10</porridge:navOrder>
   </head>
   <body>
-    <outline text="A few words about you and this blog. Pages are outlines too: a line on its own is a paragraph."/>
+    <outline text="This is a test blog using Alex's [Porridge](https://github.com/alexjj/porridge) blogging app."/>
     <outline text="Elsewhere">
-      <outline text="A line with lines under it becomes a heading, like the one above."/>
-      <outline text="[GitHub](https://github.com/) · [Mastodon](https://joinmastodon.org/)"/>
+      <outline text="[baty.net](https://baty.net) - My main blog"/>
+      <outline text="[Mastodon](https://social.lol/@jbaty)"/>
     </outline>
     <outline text="This page">
       <outline text="It's in the site's navigation because of its settings: click the cog beside the page's title in the editor to change that, rename it, or make it a draft."/>
