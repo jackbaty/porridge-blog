@@ -4,6 +4,14 @@
     <title>2026</title>
   </head>
   <body>
+    <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="1st December" type="calendarDay" date="2026-12-01">
+        <outline text="It's not just _a_ book, it's &quot;The Book&quot;" created="Tue, 01 Dec 2026 11:51:21 GMT">
+          <outline text="![The Book](/images/2026/12/thebook-01115210.webp)" created="Tue, 01 Dec 2026 11:51:50 GMT"/>
+          <outline text="I dare you not to buy this. I couldn't resist. [The Book](https://hungryminds.com/)"/>
+        </outline>
+      </outline>
+    </outline>
     <outline text="November 2026" type="calendarMonth" date="2026-11">
       <outline text="30th November" type="calendarDay" date="2026-11-30">
         <outline text="![poop bag in my yard](/images/2026/11/poop-bag-30211937.webp)" created="Mon, 30 Nov 2026 21:19:22 GMT">
