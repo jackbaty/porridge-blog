@@ -6,6 +6,12 @@
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
       <outline text="1st December" type="calendarDay" date="2026-12-01">
+        <outline text="Finding and editing notes in TheBrain using Emacs" created="Tue, 01 Dec 2026 18:40:12 GMT">
+          <outline text="I spend a lot of time in Emacs and an increasing amount of time in [TheBrain](https://thebrain.com). Wouldn't it be cool if they could work together?" created="Tue, 01 Dec 2026 18:40:35 GMT"/>
+          <outline text="To that end, I create (with Claude's help) an Emacs module that does just that."/>
+          <outline text="![Emacs keybindings for my new module](/images/2026/12/scr-20261201-laez-01184236.webp)"/>
+          <outline text="Now, while in Emacs, I can simply hit `C-c n t` to search my Brain for a thought. I can then either edit the note or jump right to that thought in TheBrain. Neat."/>
+        </outline>
         <outline text="It's not just _a_ book, it's &quot;The Book&quot;" created="Tue, 01 Dec 2026 11:51:21 GMT">
           <outline text="![The Book](/images/2026/12/thebook-01115210.webp)" created="Tue, 01 Dec 2026 11:51:50 GMT"/>
           <outline text="I dare you not to buy this. I couldn't resist. [The Book](https://hungryminds.com/)"/>
