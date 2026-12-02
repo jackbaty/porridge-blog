@@ -5,10 +5,16 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="2nd December" type="calendarDay" date="2026-12-02">
+        <outline text="Alice" created="Wed, 02 Dec 2026 22:58:04 GMT">
+          <outline text="![Alice is patient when I'm trying to use up some film](/images/2026/12/2026-roll-048-6-02225840.webp)" created="Wed, 02 Dec 2026 22:58:07 GMT"/>
+          <outline text="I paid (a lot) for the new desktop version of [Negative Lab Pro](https://www.negativelabpro.com/), so I wanted to try it on a fresh roll of film. It's a nice day, and Alice was enjoying hanging out on the deck, so told her to smile and ran a roll through the Rolleiflex. NLP seems to work well, but I need to figure out how it fits into my workflow."/>
+        </outline>
+      </outline>
       <outline text="1st December" type="calendarDay" date="2026-12-01">
         <outline text="Finding and editing notes in TheBrain using Emacs" created="Tue, 01 Dec 2026 18:40:12 GMT">
           <outline text="I spend a lot of time in Emacs and an increasing amount of time in [TheBrain](https://thebrain.com). Wouldn't it be cool if they could work together?" created="Tue, 01 Dec 2026 18:40:35 GMT"/>
-          <outline text="To that end, I create (with Claude's help) an Emacs module that does just that."/>
+          <outline text="To that end, I created (with Claude's help) an Emacs module that does just that."/>
           <outline text="![Emacs keybindings for my new module](/images/2026/12/scr-20261201-laez-01184236.webp)"/>
           <outline text="Now, while in Emacs, I can simply hit `C-c n t` to search my Brain for a thought. I can then either edit the note or jump right to that thought in TheBrain. Neat."/>
         </outline>
