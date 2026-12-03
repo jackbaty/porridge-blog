@@ -5,7 +5,9 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="3rd December" type="calendarDay" date="2026-12-03"/>
       <outline text="2nd December" type="calendarDay" date="2026-12-02">
+        <outline text="I'm spread pretty thin, blog-wise, lately. I can't decide if I care or not. Right now I don't think I do, but tomorrow I may decide it's a terrible idea and slink back over to Baty.net for everything. I've done it before." created="Thu, 03 Dec 2026 01:16:05 GMT"/>
         <outline text="Alice" created="Wed, 02 Dec 2026 22:58:04 GMT">
           <outline text="![Alice is patient when I'm trying to use up some film](/images/2026/12/2026-roll-048-6-02225840.webp)" created="Wed, 02 Dec 2026 22:58:07 GMT"/>
           <outline text="I paid (a lot) for the new desktop version of [Negative Lab Pro](https://www.negativelabpro.com/), so I wanted to try it on a fresh roll of film. It's a nice day, and Alice was enjoying hanging out on the deck, so told her to smile and ran a roll through the Rolleiflex. NLP seems to work well, but I need to figure out how it fits into my workflow."/>
