@@ -5,7 +5,9 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
-      <outline text="3rd December" type="calendarDay" date="2026-12-03"/>
+      <outline text="3rd December" type="calendarDay" date="2026-12-03">
+        <outline text="I don't feel like writing blog posts. This makes blogging at Baty.net seem kind of like work. It's where I should put everything, but I haven't been doing that, obviously. " created="Thu, 03 Dec 2026 12:00:06 GMT"/>
+      </outline>
       <outline text="2nd December" type="calendarDay" date="2026-12-02">
         <outline text="I tell myself that I want to read more, yet I've hardly read anything in months. I don't feel like it, most of the time. I'm in the middle of _Frankenstein_ right now and it's great. Even so, I read 5 or 10 pages and put it down and go do something else. I'm beginning to think that &quot;Read more&quot; is aspirational and not something I honestly want to do." created="Thu, 03 Dec 2026 01:33:36 GMT"/>
         <outline text="I'm spread pretty thin, blog-wise, lately. I can't decide if I care or not. Right now I don't think I do, but tomorrow I may decide it's a terrible idea and slink back over to Baty.net for everything. I've done it before." created="Thu, 03 Dec 2026 01:16:05 GMT"/>
