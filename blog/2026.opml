@@ -5,6 +5,9 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="8th December" type="calendarDay" date="2026-12-08">
+        <outline text="Porridge is very nice and easy to use. However, it occurred to me that I already have an outliner-based blogging tool in [Tinderbox](https://eastgate.com/Tinderbox) running at [daily.baty.net](https://daily.baty.net). I'm thinking I should take my own &quot;Use What You Have&quot; advice." created="Tue, 08 Dec 2026 11:59:51 GMT"/>
+      </outline>
       <outline text="4th December" type="calendarDay" date="2026-12-04">
         <outline text="I was wondering if my fancy film holder (for scanning) could include the sprocket holes and then I realized that if you care about that, you're doing photography wrong." created="Fri, 04 Dec 2026 11:34:53 GMT"/>
       </outline>
